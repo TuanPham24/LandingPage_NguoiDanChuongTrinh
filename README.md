@@ -21,5 +21,4 @@ npm run build
 
 ## Còn chờ
 
-- Link Google Form.
 - Tên miền: đặt biến môi trường `NEXT_PUBLIC_SITE_URL`.

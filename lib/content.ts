@@ -32,11 +32,11 @@ export const contact = {
 } as const;
 
 /**
- * Google Form for S11 — the client will send the link. ⚑
+ * Google Form for S11.
  * Paste only the long ID from ".../forms/d/e/<ID>/viewform". While it is empty,
  * the registration card asks visitors to call the hotline instead.
  */
-const FORM_ID: string = ""; // ⚑
+const FORM_ID: string = "1FAIpQLSerTMeWlYR6OJ_B4gWR4n05K6Adn22jDD81_D4Oze24NjOAwg"; // supplied by client (https://forms.gle/py1atReM5QAKievK8)
 export const REGISTRATION_FORM_URL = FORM_ID ? `https://docs.google.com/forms/d/e/${FORM_ID}/viewform` : "";
 export const REGISTER_ANCHOR = "#dang-ky";
 export const CTA_LABEL = "Đăng ký tư vấn";
