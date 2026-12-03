@@ -17,8 +17,8 @@ export const organizer = {
   certifier: "Trường Cao đẳng Truyền hình",
   /** Header logo lockup (script S01). */
   logos: [
-    { name: "VTV Nam Bộ", logo: "/images/brand/vtvnambo-logo.png", width: 397, height: 98, h: "h-6 sm:h-7" },
-    { name: "VTV College — Trường Cao đẳng Truyền hình", logo: "/images/brand/vtvcollege-logo.png", width: 219, height: 156, h: "h-8 sm:h-9" },
+    { name: "VTV Nam Bộ", logo: "/images/brand/vtvnambo-light.png", width: 442, height: 110, h: "h-6 sm:h-7" },
+    { name: "VTV College — Trường Cao đẳng Truyền hình", logo: "/images/brand/vtvcollege-light.png", width: 258, height: 183, h: "h-8 sm:h-9" },
   ],
 } as const;
 

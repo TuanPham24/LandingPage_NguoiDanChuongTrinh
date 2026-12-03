@@ -11,7 +11,7 @@ export function SiteFooter() {
       <Container className="pt-14">
         <div className="grid gap-10 border-b border-white/10 pb-12 md:grid-cols-2 lg:grid-cols-[1.4fr_0.7fr_1.1fr]">
           <div>
-            <OrganizerLogos className="px-4 py-2" />
+            <OrganizerLogos />
             <p className="mt-6 max-w-sm font-bold uppercase leading-snug tracking-[0.02em]">{organizer.fullName}</p>
             <p className="mt-3 max-w-sm text-[0.9375rem] text-white/70">
               Chứng chỉ do {organizer.certifier} cấp.

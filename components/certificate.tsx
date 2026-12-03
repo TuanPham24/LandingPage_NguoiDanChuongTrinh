@@ -23,13 +23,13 @@ export function Certificate() {
             </h2>
             <p className="mt-3 max-w-2xl text-[1.0625rem] leading-relaxed text-secondary-muted">{certificate.body}</p>
           </div>
-          <span className="inline-flex w-fit items-center rounded-card bg-white px-5 py-3">
+          <span className="inline-flex w-fit items-center">
             <Image
-              src="/images/brand/vtvcollege-logo.png"
+              src="/images/brand/vtvcollege-light.png"
               alt="VTV College — Trường Cao đẳng Truyền hình"
-              width={219}
-              height={156}
-              className="h-16 w-auto"
+              width={258}
+              height={183}
+              className="h-20 w-auto"
             />
           </span>
         </div>
