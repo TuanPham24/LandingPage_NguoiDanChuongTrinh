@@ -37,10 +37,10 @@ export function Overview() {
               className="h-auto w-full rounded-panel"
             />
             <Image
-              src="/images/thuc-hanh/luyen-giong.jpg"
-              alt="Luyện giọng trong phòng thu"
-              width={1400}
-              height={787}
+              src="/images/khoa-hoc/giang-vien-thi-pham.jpg"
+              alt="Giảng viên thị phạm trực tiếp cho học viên tại VTV Nam Bộ"
+              width={1600}
+              height={1067}
               sizes="(min-width: 1024px) 240px, 40vw"
               className="absolute -bottom-8 -left-4 hidden aspect-[3/2] h-auto w-[44%] rounded-card object-cover ring-8 ring-white sm:block lg:-left-10"
             />

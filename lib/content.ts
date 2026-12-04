@@ -92,7 +92,7 @@ export const reasons = {
   /** Class photos supplied by the client (Drive, 12/2026). */
   photos: [
     { src: "/images/khoa-hoc/giang-vien-theo-doi.jpg", alt: "Giảng viên theo dõi sát sao học viên thực hành tại trường quay", caption: "Giảng viên theo dõi sát sao" },
-    { src: "/images/khoa-hoc/giang-vien-thi-pham.jpg", alt: "Giảng viên thị phạm trực tiếp cho học viên tại VTV Nam Bộ", caption: "Giảng viên thị phạm trực tiếp" },
+    { src: "/images/thuc-hanh/luyen-giong.jpg", alt: "Học viên luyện giọng trong phòng thu", caption: "Luyện giọng trong phòng thu" },
   ],
 } as const;
 
@@ -219,7 +219,7 @@ export const certificate = {
   photos: [
     { src: "/images/khoa-hoc/khoa-4-nhan-chung-chi.jpg", alt: "Học viên Khóa 4 nhận chứng chỉ tại VTV Nam Bộ", caption: "Khóa 4 nhận bằng, chứng chỉ tích hợp được trên VNeID" },
     { src: "/images/khoa-hoc/trao-chung-chi.jpg", alt: "Lãnh đạo trao chứng chỉ cho học viên", caption: "Chứng chỉ tích hợp được trên VNeID" },
-    { src: "/images/khoa-hoc/trao-chung-chi-2.jpg", alt: "Giảng viên trao chứng chỉ cho học viên" },
+    { src: "/images/khoa-hoc/trao-chung-chi-2.jpg", alt: "Giảng viên trao chứng chỉ cho học viên", caption: "Học viên nhận chứng chỉ Trường Cao đẳng Truyền hình" },
   ],
 } as const;
 
