@@ -92,7 +92,7 @@ export const reasons = {
   /** Class photos supplied by the client (Drive, 12/2026). */
   photos: [
     { src: "/images/khoa-hoc/giang-vien-theo-doi.jpg", alt: "Giảng viên theo dõi sát sao học viên thực hành tại trường quay", caption: "Giảng viên theo dõi sát sao" },
-    { src: "/images/thuc-hanh/luyen-giong.jpg", alt: "Học viên luyện giọng trong phòng thu", caption: "Luyện giọng trong phòng thu" },
+    { src: "/images/khoa-hoc/giang-vien-thi-pham.jpg", alt: "Giảng viên thị phạm trực tiếp cho học viên tại VTV Nam Bộ", caption: "Giảng viên thị phạm trực tiếp" },
   ],
 } as const;
 
