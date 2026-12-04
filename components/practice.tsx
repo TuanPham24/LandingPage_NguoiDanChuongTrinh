@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { practice } from "@/lib/content";
-import { Container, SectionHeading, cn } from "./ui";
+import { Container, PhotoCaption, SectionHeading, cn } from "./ui";
 
 /** S07 · Practice environment — stage and studio photo mosaic. */
 export function Practice() {
@@ -11,15 +11,17 @@ export function Practice() {
         <SectionHeading id="practice-title" tone="dark" eyebrow="Môi trường thực hành" title={practice.title} lead={practice.body} />
 
         <div className="mt-12 grid gap-3 sm:grid-cols-4 sm:grid-rows-2">
-          <Image
-            data-reveal
-            src={main.src}
-            alt={main.alt}
-            width={main.w}
-            height={main.h}
-            sizes="(min-width: 640px) 50vw, 100vw"
-            className="aspect-[4/3] h-full w-full rounded-card object-cover sm:col-span-2 sm:row-span-2"
-          />
+          <figure data-reveal className="relative overflow-hidden rounded-card sm:col-span-2 sm:row-span-2">
+            <Image
+              src={main.src}
+              alt={main.alt}
+              width={main.w}
+              height={main.h}
+              sizes="(min-width: 640px) 50vw, 100vw"
+              className="aspect-[4/3] h-full w-full object-cover"
+            />
+            <PhotoCaption>{main.caption}</PhotoCaption>
+          </figure>
           {rest.map((p, i) => (
             <Image
               key={p.src}

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { reasons } from "@/lib/content";
-import { ButtonLink, Container, SectionHeading } from "./ui";
+import { ButtonLink, Container, PhotoCaption, SectionHeading } from "./ui";
 
 /** S03 · Why this course — 4 numbered reasons on deep blue. */
 export function Reasons() {
@@ -10,24 +10,21 @@ export function Reasons() {
       <Container>
         <div className="grid items-end gap-10 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
           <SectionHeading id="reasons-title" tone="dark" eyebrow="Vì sao nên chọn khóa học?" title={reasons.title} />
-          <figure data-reveal className="grid grid-cols-2 gap-3">
-            <Image
-              src="/images/thuc-hanh/ban-tin.jpg"
-              alt="Biên tập viên dẫn bản tin"
-              width={810}
-              height={569}
-              sizes="(min-width: 1024px) 260px, 50vw"
-              className="aspect-[4/3] h-auto w-full rounded-card object-cover ring-1 ring-white/10"
-            />
-            <Image
-              src="/images/thuc-hanh/hau-truong.jpg"
-              alt="MC chuẩn bị kịch bản ở hậu trường"
-              width={1024}
-              height={683}
-              sizes="(min-width: 1024px) 260px, 50vw"
-              className="aspect-[4/3] h-auto w-full rounded-card object-cover ring-1 ring-white/10"
-            />
-          </figure>
+          <div data-reveal className="grid grid-cols-2 gap-3">
+            {reasons.photos.map((p) => (
+              <figure key={p.src} className="relative overflow-hidden rounded-card ring-1 ring-white/10">
+                <Image
+                  src={p.src}
+                  alt={p.alt}
+                  width={1600}
+                  height={1067}
+                  sizes="(min-width: 1024px) 260px, 50vw"
+                  className="aspect-[4/3] h-auto w-full object-cover"
+                />
+                <PhotoCaption>{p.caption}</PhotoCaption>
+              </figure>
+            ))}
+          </div>
         </div>
 
         <ol className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

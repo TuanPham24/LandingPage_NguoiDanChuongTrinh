@@ -88,6 +88,11 @@ export const reasons = {
     { title: "Chứng chỉ", body: "Chứng chỉ do Trường Cao đẳng Truyền hình cấp, có giá trị hành nghề toàn quốc." },
   ],
   cta: "Tìm hiểu chương trình học",
+  /** Class photos supplied by the client (Drive, 12/2026). */
+  photos: [
+    { src: "/images/khoa-hoc/giang-vien-theo-doi.jpg", alt: "Giảng viên theo dõi sát sao học viên thực hành tại trường quay", caption: "Giảng viên theo dõi sát sao" },
+    { src: "/images/khoa-hoc/giang-vien-thi-pham.jpg", alt: "Giảng viên thị phạm trực tiếp cho học viên tại VTV Nam Bộ", caption: "Giảng viên thị phạm trực tiếp" },
+  ],
 } as const;
 
 /* S04 · Instructors ---------------------------------------------------- */
@@ -179,11 +184,11 @@ export const practice = {
   title: "Trải nghiệm công việc của người dẫn chương trình tại trường quay",
   body: "Học tập và trải nghiệm thực tế tại VTV Nam Bộ. Học viên luyện dẫn với hệ thống máy nhắc chữ, tương tác với camera, hình ảnh đồ họa, bạn dẫn và khán giả trường quay; làm quen với hiệu lệnh của đạo diễn.",
   photos: [
+    { src: "/images/khoa-hoc/mc-khoa-6-truong-quay.jpg", w: 1600, h: 1200, alt: "Học viên MC Khóa 6 tại trường quay VTV Nam Bộ", caption: "MC Khóa 6 – Được đào tạo trong môi trường chuẩn truyền hình" },
+    { src: "/images/khoa-hoc/giang-vien-huong-dan.jpg", w: 1600, h: 1067, alt: "Giảng viên hướng dẫn học viên trong trường quay" },
     { src: "/images/thuc-hanh/truong-quay.jpg", w: 1400, h: 788, alt: "Toàn cảnh trường quay thời sự với bàn dẫn và màn hình LED" },
     { src: "/images/thuc-hanh/ban-dan.jpg", w: 896, h: 504, alt: "Hai người dẫn tại bàn dẫn chương trình Toàn cảnh 24h" },
     { src: "/images/thuc-hanh/hau-truong.jpg", w: 1024, h: 683, alt: "MC chuẩn bị kịch bản ở hậu trường sự kiện" },
-    { src: "/images/thuc-hanh/dan-chuong-trinh.jpg", w: 640, h: 360, alt: "Người dẫn đứng trước phông nền trường quay" },
-    { src: "/images/thuc-hanh/talkshow.jpg", w: 615, h: 410, alt: "Ghi hình talkshow có khán giả trường quay" },
   ],
 } as const;
 
@@ -196,13 +201,25 @@ export const outcomes = {
     { title: "Bản lĩnh xử lý tình huống", body: "Rèn phản xạ, khả năng ứng biến và sự tự tin trước ống kính, khán giả và trong các tình huống dẫn trực tiếp." },
     { title: "Định hướng nghề nghiệp", body: "Củng cố kỹ năng để tự tin ứng tuyển vào các đài phát thanh – truyền hình, công ty truyền thông hoặc theo đuổi công việc MC sự kiện." },
   ],
+  photo: {
+    src: "/images/khoa-hoc/loi-moi-hop-tac.jpg",
+    w: 1067,
+    h: 1600,
+    alt: "Hai học viên dẫn chương trình lễ bế giảng và khai giảng tại VTV Nam Bộ",
+    caption: "Lời mời hợp tác các chương trình tại Đài sau khóa học",
+  },
 } as const;
 
 /* S09 · Certificate ---------------------------------------------------- */
 
 export const certificate = {
   title: "Chứng chỉ do Trường Cao đẳng Truyền hình cấp",
-  body: "Học viên được cấp chứng chỉ của Trường Cao đẳng Truyền hình theo quy định của chương trình đào tạo. Chứng chỉ có giá trị hành nghề toàn quốc, khẳng định uy tín và năng lực chuyên môn.",
+  body: "Học viên được cấp chứng chỉ của Trường Cao đẳng Truyền hình theo quy định của chương trình đào tạo. Chứng chỉ có giá trị hành nghề toàn quốc, khẳng định uy tín và năng lực chuyên môn, tích hợp được trên VNeID.",
+  photos: [
+    { src: "/images/khoa-hoc/khoa-4-nhan-chung-chi.jpg", alt: "Học viên Khóa 4 nhận chứng chỉ tại VTV Nam Bộ", caption: "Khóa 4 nhận bằng, chứng chỉ tích hợp được trên VNeID" },
+    { src: "/images/khoa-hoc/trao-chung-chi.jpg", alt: "Lãnh đạo trao chứng chỉ cho học viên", caption: "Chứng chỉ tích hợp được trên VNeID" },
+    { src: "/images/khoa-hoc/trao-chung-chi-2.jpg", alt: "Giảng viên trao chứng chỉ cho học viên" },
+  ],
 } as const;
 
 /* S10 · FAQ ------------------------------------------------------------ */

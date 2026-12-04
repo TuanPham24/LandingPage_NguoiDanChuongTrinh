@@ -108,3 +108,12 @@ export function ButtonLink({
     </a>
   );
 }
+
+/** Caption laid over the bottom of a photo; the parent must be `relative`. */
+export function PhotoCaption({ children }: { children: ReactNode }) {
+  return (
+    <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/45 to-transparent px-4 pb-3 pt-10 text-[0.875rem] font-semibold leading-snug text-white">
+      {children}
+    </figcaption>
+  );
+}

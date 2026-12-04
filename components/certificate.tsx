@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Award } from "lucide-react";
 import { certificate } from "@/lib/content";
-import { Container, Eyebrow } from "./ui";
+import { Container, Eyebrow, PhotoCaption } from "./ui";
 
 /** S09 · Certificate issued by Trường Cao đẳng Truyền hình (VTV College). */
 export function Certificate() {
@@ -32,6 +32,26 @@ export function Certificate() {
               className="h-20 w-auto"
             />
           </span>
+        </div>
+
+        <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {certificate.photos.map((p, i) => (
+            <figure
+              key={p.src}
+              data-reveal
+              className={i === 0 ? "relative overflow-hidden rounded-card sm:col-span-2" : "relative overflow-hidden rounded-card"}
+            >
+              <Image
+                src={p.src}
+                alt={p.alt}
+                width={1600}
+                height={1067}
+                sizes={i === 0 ? "(min-width: 1024px) 50vw, (min-width: 640px) 100vw, 100vw" : "(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"}
+                className="aspect-[3/2] h-full w-full object-cover"
+              />
+              {"caption" in p && <PhotoCaption>{p.caption}</PhotoCaption>}
+            </figure>
+          ))}
         </div>
       </Container>
     </section>
