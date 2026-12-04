@@ -1,4 +1,4 @@
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Globe, Mail, MapPin, Phone } from "lucide-react";
 import { REGISTER_ANCHOR, contact, navLinks, organizer, site } from "@/lib/content";
 import { FacebookIcon } from "./icons";
 import { OrganizerLogos } from "./organizer-logos";
@@ -67,6 +67,12 @@ export function SiteFooter() {
                 <FacebookIcon className="mt-1 size-4 shrink-0 text-primary-on-dark" />
                 <a href={contact.facebook.href} target="_blank" rel="noopener" className="hover:underline">
                   Facebook: {contact.facebook.label}
+                </a>
+              </li>
+              <li className="flex gap-3">
+                <Globe aria-hidden className="mt-1 size-4 shrink-0 text-primary-on-dark" />
+                <a href={contact.website.href} target="_blank" rel="noopener" className="hover:underline">
+                  Website: {contact.website.label}
                 </a>
               </li>
             </ul>

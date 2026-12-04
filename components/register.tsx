@@ -1,4 +1,4 @@
-import { ClipboardList, ExternalLink, Mail, Phone } from "lucide-react";
+import { ClipboardList, ExternalLink, Globe, Mail, Phone } from "lucide-react";
 import { REGISTRATION_FORM_URL, contact, register } from "@/lib/content";
 import { FacebookIcon } from "./icons";
 import { Container, Eyebrow } from "./ui";
@@ -49,6 +49,15 @@ export function Register() {
                 >
                   <FacebookIcon className="size-4" />
                   {contact.facebook.label}
+                </a>
+                <a
+                  href={contact.website.href}
+                  target="_blank"
+                  rel="noopener"
+                  className="inline-flex min-h-11 items-center gap-2 rounded-btn border border-white/30 px-4 text-[0.9375rem] font-semibold transition-colors hover:border-white"
+                >
+                  <Globe aria-hidden className="size-4" />
+                  {contact.website.label}
                 </a>
               </div>
             </div>

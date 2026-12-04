@@ -29,6 +29,7 @@ export const contact = {
   ],
   email: { label: "hocvienvtv9@gmail.com", href: "mailto:hocvienvtv9@gmail.com" },
   facebook: { label: "Hoccungvtv9", href: "https://www.facebook.com/hoccungvtv9" },
+  website: { label: "vscn.edu.vn", href: "https://vscn.edu.vn" },
 } as const;
 
 /**
